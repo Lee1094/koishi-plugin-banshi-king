@@ -1,0 +1,29 @@
+{
+    "name": "koishi-plugin-banshi-king",
+    "description": "搬屎大王插件 - AI 识别群内搬屎内容，自动统计排行",
+    "version": "1.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "keywords": [
+        "koishi",
+        "koishi-plugin",
+        "banshi",
+        "搬屎",
+        "群统计"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Lee1094/koishi-plugin-banshi-king.git"
+    },
+    "peerDependencies": {
+        "koishi": "^4.18.0"
+    },
+    "koishi": {
+        "description": {
+            "zh": "搬屎大王：AI 自动识别群内搬屎/倒垃圾行为，发送"搬屎大王"查看排行榜"
+        },
+        "service": {
+            "required": ["database"]
+        }
+    }
+}
